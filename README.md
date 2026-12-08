@@ -5,7 +5,13 @@ Autonomous embedded edge-AI vision pipelines running on the **BeagleY-AI (TI J72
 All video capture, ISP processing, multi-branch scaling, color conversion, and H.264 encoding execute in TI hardware accelerators (`tiovx` / V4L2), while neural network inference runs on the **TI TIDL accelerator (`TIDLExecutionProvider`)**. To maintain sub-200 ms Wi-Fi streaming latency, the hardware-encoded H.264 stream (WebRTC via MediaMTX) and lightweight AI metadata (WebSocket JSON) are transmitted separately and fused on the client browser `<canvas>`.
 
 ---
+## Live Demo
 
+
+https://github.com/user-attachments/assets/fe607617-6df8-49ff-9284-49178b4ba735
+
+
+---
 ## Included Applications
 
 This repository provides two complete, ready-to-run examples demonstrating both `float32` keypoint models and `uint8` object/face detection models on TI TIDL:
